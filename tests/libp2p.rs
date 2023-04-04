@@ -30,6 +30,7 @@ async fn libp2p() {
     let mut litep2p = Litep2p::new(LiteP2pConfiguration::new(
         vec!["/ip6/::1/tcp/7777".parse().expect("valid multiaddress")],
         vec![],
+        vec![],
     ))
     .await
     .unwrap();
