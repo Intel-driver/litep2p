@@ -34,7 +34,8 @@ async fn identify() {
 
     litep2p
         .open_connection("/ip6/::1/tcp/9999".parse().expect("valid multiaddress"))
-        .await;
+        .await
+        .unwrap();
 
     loop {
         let _ = litep2p.next_event().await;
