@@ -20,6 +20,8 @@
 
 use tokio_util::codec::{Decoder, Encoder, Framed};
 
+pub mod identity;
+
 pub trait Codec<D>: Encoder<D> + Decoder {}
 
 impl<D, T: Encoder<D> + Decoder> Codec<D> for T {}
