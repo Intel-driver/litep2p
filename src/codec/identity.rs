@@ -38,7 +38,7 @@ impl Identity {
 }
 
 impl Decoder for Identity {
-    type Item = Bytes;
+    type Item = BytesMut;
     type Error = Error;
 
     fn decode(&mut self, src: &mut BytesMut) -> Result<Option<Self::Item>, Self::Error> {
@@ -46,7 +46,7 @@ impl Decoder for Identity {
             return Ok(None);
         }
 
-        Ok(Some(src.split_to(self.payload_len).freeze()))
+        Ok(Some(src.split_to(self.payload_len)))
     }
 }
 
