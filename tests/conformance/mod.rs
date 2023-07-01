@@ -19,10 +19,8 @@
 // DEALINGS IN THE SOFTWARE.
 
 #[cfg(test)]
-mod go_libp2p;
+mod golang;
 #[cfg(test)]
-mod rust_identify;
-#[cfg(test)]
-mod rust_ping;
+mod rust;
 #[cfg(test)]
 mod substrate;
