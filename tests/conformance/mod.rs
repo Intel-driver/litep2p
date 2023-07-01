@@ -24,3 +24,5 @@ mod go_libp2p;
 mod rust_identify;
 #[cfg(test)]
 mod rust_ping;
+#[cfg(test)]
+mod substrate;
