@@ -26,7 +26,10 @@ use crate::{
     peer_id::PeerId,
     protocol::{Direction, ProtocolSet},
     substream::{channel::SubstreamBackend, SubstreamType},
-    transport::{webrtc::WebRtcEvent, TransportContext},
+    transport::{
+        webrtc::{schema, WebRtcEvent},
+        TransportContext,
+    },
     types::{ConnectionId, SubstreamId},
 };
 
@@ -54,16 +57,6 @@ use std::{
 
 /// Logging target for the file.
 const LOG_TARGET: &str = "webrtc::connection";
-
-mod schema {
-    pub(super) mod webrtc {
-        include!(concat!(env!("OUT_DIR"), "/webrtc.rs"));
-    }
-
-    pub(super) mod noise {
-        include!(concat!(env!("OUT_DIR"), "/noise.rs"));
-    }
-}
 
 /// Create Noise handshake state and keypair.
 // TODO: move this code to `crypto::noise`
