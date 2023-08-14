@@ -23,6 +23,26 @@ use crate::transport::{Transport, TransportCommand, TransportContext};
 use multiaddr::Multiaddr;
 use tokio::sync::mpsc::Receiver;
 
+mod certificate;
+mod config;
+mod error;
+mod fingerprint;
+mod req_res_chan;
+mod sdp;
+mod udp_mux;
+mod upgrade;
+mod util;
+
+mod schema {
+    pub(super) mod webrtc {
+        include!(concat!(env!("OUT_DIR"), "/webrtc.rs"));
+    }
+
+    pub(super) mod noise {
+        include!(concat!(env!("OUT_DIR"), "/noise.rs"));
+    }
+}
+
 #[derive(Debug)]
 pub struct WebRtcTransportConfig {}
 
