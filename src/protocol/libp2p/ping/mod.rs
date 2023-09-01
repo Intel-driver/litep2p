@@ -207,7 +207,6 @@ impl Ping {
                 event = self.pending_outbound.next(), if !self.pending_outbound.is_empty() => {
                     match event {
                         Some(Ok((peer, elapsed))) => {
-                            tracing::info!(target: LOG_TARGET, ?peer, "report ping time for peer");
                             let _ = self
                                 .tx
                                 .send(PingEvent::Ping {
