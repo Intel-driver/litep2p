@@ -18,10 +18,12 @@
 // FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 // DEALINGS IN THE SOFTWARE.
 
+//! TCP transport configuration.
+
 use multiaddr::Multiaddr;
 use yamux::Config;
 
-// Transport configuration.
+/// TCP transport configuration.
 #[derive(Debug, Clone)]
 pub struct TransportConfig {
     /// Listen address for the transport.
