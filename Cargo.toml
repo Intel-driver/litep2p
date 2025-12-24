@@ -14,7 +14,7 @@ bs58 = "0.4.0"
 bytes = "1.6.1"
 cid = "0.10.1"
 ed25519-dalek = { version = "2.1.1", features = ["rand_core"] }
-futures = "0.3.27"
+futures = "0.3.31"
 futures-timer = "3.0.3"
 hex-literal = "0.4.1"
 indexmap = { version = "2.0.0", features = ["std"] }
